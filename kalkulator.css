@@ -1,0 +1,168 @@
+/* Anggi Nur Irfendi - 202432018 | Laporan 3 PEMWEB A */
+.welcome {
+  background: #d9fff7;
+  color: var(--primary-dark);
+  border: 1px solid #a8f3e8;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.calculator-card {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  padding: 0;
+}
+
+.calculator-header {
+  background: #0b1220;
+  color: #ffffff;
+  padding: 26px;
+}
+
+.calculator-header .label {
+  color: #75f0e2;
+}
+
+.calculator-header p:last-child {
+  color: #d4d8e0;
+  margin-bottom: 0;
+}
+
+.weight-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.weight-box div {
+  padding: 18px 8px;
+  border-right: 1px solid var(--border);
+}
+
+.weight-box div:last-child {
+  border-right: none;
+}
+
+.weight-box strong,
+.weight-box span {
+  display: block;
+}
+
+.weight-box span {
+  margin-top: 5px;
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 20px;
+}
+
+form {
+  padding: 26px;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 700;
+}
+
+#btnHitung {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.error-box {
+  margin: 0 26px 22px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #ffe8e5;
+  color: var(--danger);
+  border: 1px solid #ffc4bd;
+  line-height: 1.6;
+}
+
+.result-box {
+  margin: 0 26px 26px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.result-box p {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.result-box h2 {
+  font-size: 42px;
+  margin-bottom: 14px;
+}
+
+.grade-pill {
+  display: inline-block;
+  min-width: 88px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.grade-A {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.grade-B {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.grade-C {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.grade-D {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.grade-E {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 500px) {
+  .calculator-header,
+  form {
+    padding: 20px;
+  }
+
+  .weight-box {
+    grid-template-columns: 1fr;
+  }
+
+  .weight-box div {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .weight-box div:last-child {
+    border-bottom: none;
+  }
+
+  .error-box,
+  .result-box {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}

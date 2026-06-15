@@ -1,0 +1,13 @@
+<!-- Anggi Nur Irfendi - 202432018 | Laporan 3 PEMWEB A -->
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f9f8e"/>
+      <stop offset="100%" stop-color="#163a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="250" fill="url(#bg)"/>
+  <circle cx="250" cy="190" r="82" fill="#ffffff" opacity="0.92"/>
+  <path d="M115 420c25-87 92-132 135-132s110 45 135 132" fill="#ffffff" opacity="0.92"/>
+  <text x="250" y="460" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">ANI</text>
+</svg>
